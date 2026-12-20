@@ -2,6 +2,12 @@
 
 A Streamlit dashboard for exploring vehicle crossings in a recorded traffic clip. OpenCV reads the video, YOLO11s detects vehicles and BoT-SORT tracks them. The crossing log includes both the instantaneous prediction and the class selected by voting over up to ten observations.
 
+[![Recorded Kütahya traffic simulation showing camera locations and congestion changes](traffic-preview.gif)](Traffic-Demo-Map.mp4?raw=true)
+
+**[▶ Watch the full demo (36 seconds, MP4)](Traffic-Demo-Map.mp4?raw=true)** · [Demo guide](DEMO.md)
+
+The preview shows the map from 00:13 to 00:26. The camera locations are illustrative. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
 ## Run on Windows
 
 Use Python 3.10.11 and run these commands from the project root in PowerShell.
@@ -12,7 +18,7 @@ py -3.10 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run dashboard.py
 ```
 
-The included numeric CSV supports the overview, monitoring replay and reports. Video files and model weights stay local. To restore the video panels, place the matching original in `data/traffic.mp4` and the H.264 result in `outputs/processed_traffic_web.mp4`. Map tiles require internet access.
+The included numeric CSV supports the overview, monitoring replay and reports. The source video, processed footage and model weights stay local. The demo is a screen recording of the dashboard. To restore the video panels, place the matching original in `data/traffic.mp4` and the H.264 result in `outputs/processed_traffic_web.mp4`. Map tiles require internet access.
 
 ## Analyze another recording
 
