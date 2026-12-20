@@ -1,0 +1,19 @@
+{
+  "model": "yolo11s",
+  "vote_frames": 10,
+  "frames": 549,
+  "count": 15,
+  "types": {
+    "car": 13,
+    "truck": 1,
+    "bus": 0,
+    "motorcycle": 1
+  },
+  "video_seconds": 11.4489375,
+  "warmup_frames": 10,
+  "warm_fps": 2.07713328638064,
+  "warm_mean_ms": 481.4327547282623,
+  "warm_median_ms": 438.75820003449917,
+  "track_seconds": 266.5517284984235,
+  "processing_seconds": 287.3814467000775
+}

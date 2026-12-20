@@ -1,0 +1,16 @@
+Frame,Time,Track ID,X,Y,Direction,Instant class,Voted class,Observations
+26,0.542,1,302,548,away,car,car,10
+45,0.938,49,73,546,away,car,car,10
+66,1.376,114,348,548,away,motorcycle,motorcycle,6
+81,1.689,100,184,544,away,truck,car,10
+118,2.461,153,301,548,away,car,car,10
+144,3.003,193,176,550,away,car,car,10
+206,4.296,265,301,547,away,car,car,10
+281,5.86,357,189,549,away,car,car,10
+307,6.402,410,86,548,away,car,car,10
+345,7.195,444,319,549,away,truck,truck,10
+390,8.133,505,75,544,away,car,car,10
+425,8.863,561,171,547,away,car,car,10
+431,8.988,555,322,548,away,car,car,10
+517,10.782,626,302,549,away,car,car,10
+521,10.865,638,103,549,away,car,car,10
